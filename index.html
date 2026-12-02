@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Victor Paul's personal portfolio and CV">
+  <title>Victor Paul | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">Victor<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
+      <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Victor Paul</span></h1>
+        <h2>I'm a <span id="typingText">IT Student</span><i class="cursor">|</i></h2>
+        <p class="lead">I enjoy learning about information technology, web development, Java programming and computer networking.</p>
+        <div class="actions">
+          <a class="btn" href="#projects">Explore my work</a>
+          <a class="btn btn-outline" href="cv.pdf" download>Download CV (PDF)</a>
+        </div>
+        <p class="small-note">Add your own CV file as <b>cv.pdf</b> in this folder.</p>
+      </div>
+      <div class="hero-photo">
+        <img src="image/victor.png" alt="Victor Paul profile photograph" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="photo-placeholder">
+        <span>VP</span>
+        <small>Add your photo: image/victor.png</small>
+      </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW ME</p><h2>About<span>Me</span></h2>
+      </div>
+      <div class="panel about-panel">
+        <h3>Personal Profile</h3>
+        <p>My name is Victor Paul. I am interested in information technology, programming, computer networking and building useful digital solutions. I am continuously developing my skills through learning and practical projects.</p>
+        <div class="details-grid">
+          <p><b>Name:</b> Victor Paul</p><p><b>Nationality:</b> Tanzanian</p>
+          <p><b>Field:</b> Information Technology</p><p><b>Email:</b> <span data-email>YOUR_EMAIL@example.com</span></p>
+          <p><b>Phone:</b> Add your phone number</p><p><b>Location:</b> Tanzania</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading"><p class="eyebrow">MY LEARNING JOURNEY</p><h2>Education</h2></div>
+      <div class="timeline">
+        <article class="panel timeline-item"><span class="dot"></span><p class="eyebrow">ADD YOUR YEARS</p><h3>College / Institution</h3><p>Course: Information Technology</p><p class="muted">Replace this with your real institution, qualification and study dates.</p></article>
+        <article class="panel timeline-item"><span class="dot"></span><p class="eyebrow">ADD YOUR YEARS</p><h3>Secondary School</h3><p>Replace with your school and qualification.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading"><p class="eyebrow">WHAT I AM LEARNING</p><h2>Technical Skills</h2></div>
+      <div class="skills-grid">
+        <div class="panel skill"><div><b>HTML</b><span>Web structure</span></div><div class="track"><i style="width:75%"></i></div></div>
+        <div class="panel skill"><div><b>CSS</b><span>Web styling</span></div><div class="track"><i style="width:65%"></i></div></div>
+        <div class="panel skill"><div><b>JavaScript</b><span>Web interactivity</span></div><div class="track"><i style="width:50%"></i></div></div>
+        <div class="panel skill"><div><b>Java</b><span>Programming</span></div><div class="track"><i style="width:55%"></i></div></div>
+        <div class="panel skill"><div><b>Computer Networking</b><span>Networking fundamentals</span></div><div class="track"><i style="width:60%"></i></div></div>
+        <div class="panel skill"><div><b>Cisco Packet Tracer</b><span>Network simulation</span></div><div class="track"><i style="width:55%"></i></div></div>
+      </div>
+      <p class="small-note">Adjust the skill bars to reflect your real experience.</p>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading"><p class="eyebrow">PRACTICAL WORK</p><h2>My Projects</h2></div>
+      <div class="cards-grid" id="projectList">
+        <article class="panel project-card"><div class="project-icon">⌘</div><h3>Personal Portfolio</h3><p>A responsive personal website built with HTML, CSS and JavaScript.</p><span class="tag">HTML · CSS · JavaScript</span></article>
+        <article class="panel project-card"><div class="project-icon">⌁</div><h3>Java Application</h3><p>A Java learning project. Add a short description of your actual application.</p><span class="tag">Java</span></article>
+        <article class="panel project-card"><div class="project-icon">◎</div><h3>Network Simulation</h3><p>A practice network topology created with Cisco Packet Tracer.</p><span class="tag">Networking</span></article>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="section-heading"><p class="eyebrow">MOMENTS & WORK</p><h2>Photo Gallery</h2></div>
+      <div class="gallery-grid">
+        <figure class="panel gallery-tile"><img src="image/victor.png" alt="Victor portrait" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><figcaption>Professional Profile</figcaption><div class="gallery-placeholder">Add image/victor.png</div></figure>
+        <figure class="panel gallery-tile"><img src="image/project-outcomes.jpg" alt="Project photograph" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><figcaption>My Project</figcaption><div class="gallery-placeholder">Add image/project-outcomes.jpg</div></figure>
+        <figure class="panel gallery-tile"><img src="image/certificate.png" alt="Certificate photograph" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><figcaption>Certificate</figcaption><div class="gallery-placeholder">Add image/certificate.png</div></figure>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-heading"><p class="eyebrow">LET'S CONNECT</p><h2>Contact Me</h2></div>
+      <form class="panel contact-form" id="contactForm">
+        <label>Your name<input id="senderName" required placeholder="Enter your name"></label>
+        <label>Your email<input id="senderEmail" type="email" required placeholder="Enter your email"></label>
+        <label>Message<textarea id="senderMessage" rows="5" required placeholder="Write your message"></textarea></label>
+        <button class="btn" type="submit">Prepare Email Message</button>
+        <p class="form-status" id="formStatus" aria-live="polite">This opens your email app with the message prepared. It does not send automatically.</p>
+      </form>
+    </section>
+
+    <section class="section admin-section" id="admin">
+      <div class="section-heading"><p class="eyebrow">LOCAL DEMO</p><h2>Portfolio Admin</h2></div>
+      <div class="panel admin-panel">
+        <p>This simple demo lets you change the short profile text in this browser. It is not a secure online admin system and does not use a server or database.</p>
+        <label>Profile introduction<textarea id="adminBio" rows="3">I enjoy learning about information technology, web development, Java programming and computer networking.</textarea></label>
+        <div class="actions"><button class="btn" id="saveBio">Save on this device</button><button class="btn btn-outline" id="resetBio">Reset</button></div>
+        <p class="form-status" id="adminStatus" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> Victor Paul. Built with HTML, CSS & JavaScript.</p><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
